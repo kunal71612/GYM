@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORGE — Elite Fitness Club | Premium Gym Experience</title>
+  <meta name="description" content="FORGE is an elite fitness club offering world-class training, certified coaches, and premium equipment. Transform your body and mind in a luxury environment." />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️</text></svg>" />
+</head>
+<body>
+
+  <!-- ========== Preloader ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">FORGE<span>.</span></div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- ========== Custom Cursor ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== Navigation ========== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">FORGE<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#training">Training</a>
+        <a href="#features">Why Us</a>
+        <a href="#membership">Membership</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#membership" class="nav-cta">Join Now</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== Hero Section ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="{{ url_for('static', filename='images/hero-athlete.png') }}" alt="Elite athlete performing a heavy deadlift in a premium gym" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        Elite Fitness Experience
+      </div>
+      <h1 class="reveal reveal-delay-1">
+        Forge Your<br /><em>Strongest Self.</em>
+      </h1>
+      <p class="hero-subtitle reveal reveal-delay-2">
+        Where elite training meets luxury. Push your limits in a world-class environment built for those who demand excellence.
+      </p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#membership" class="btn-primary">
+          Join Now
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#contact" class="btn-secondary">
+          Book a Free Trial
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== Elite Training Section ========== -->
+  <section class="section" id="training">
+    <div class="floating-element float-1"></div>
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Elite Training Programs</h2>
+        <p class="section-subtitle">
+          Scientifically designed programs delivered by world-class coaches to unlock your full potential.
+        </p>
+      </div>
+      <div class="training-grid">
+        <!-- Strength Training -->
+        <div class="training-card reveal reveal-delay-1">
+          <div class="training-card-bg">
+            <img src="{{ url_for('static', filename='images/strength-training.png') }}" alt="Strength training with heavy barbell" />
+          </div>
+          <div class="training-card-overlay"></div>
+          <div class="training-card-content">
+            <div class="training-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M3 10v4"/><path d="M5 8v8"/><path d="M19 8v8"/><path d="M21 10v4"/><path d="M12 3v18"/></svg>
+            </div>
+            <h3>Strength Training</h3>
+            <p>Build raw power with periodized programs targeting progressive overload and compound movements.</p>
+          </div>
+          <div class="training-card-glow"></div>
+        </div>
+
+        <!-- Functional Fitness -->
+        <div class="training-card reveal reveal-delay-2">
+          <div class="training-card-bg">
+            <img src="{{ url_for('static', filename='images/functional-fitness.png') }}" alt="Functional fitness battle ropes workout" />
+          </div>
+          <div class="training-card-overlay"></div>
+          <div class="training-card-content">
+            <div class="training-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Functional Fitness</h3>
+            <p>Dynamic full-body training that builds real-world athleticism, mobility, and conditioning.</p>
+          </div>
+          <div class="training-card-glow"></div>
+        </div>
+
+        <!-- Personal Coaching -->
+        <div class="training-card reveal reveal-delay-3">
+          <div class="training-card-bg">
+            <img src="{{ url_for('static', filename='images/personal-training.png') }}" alt="Personal coaching session in luxury gym" />
+          </div>
+          <div class="training-card-overlay"></div>
+          <div class="training-card-content">
+            <div class="training-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Personal Coaching</h3>
+            <p>One-on-one guidance from certified elite trainers who tailor every session to your goals.</p>
+          </div>
+          <div class="training-card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Why Choose Us Section ========== -->
+  <section class="section" id="features" style="background: var(--bg-surface);">
+    <div class="floating-element float-2"></div>
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">The Forge Difference</span>
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">
+          Every detail is crafted to deliver an unparalleled fitness experience.
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+          </div>
+          <h3>Certified Trainers</h3>
+          <p>Our coaches hold internationally recognized certifications and bring years of elite-level experience.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3>Premium Equipment</h3>
+          <p>State-of-the-art machines and free weights from the world's most trusted fitness brands.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Nutrition Guidance</h3>
+          <p>Personalized meal plans and nutrition coaching to fuel your transformation from the inside out.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-4">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+          </div>
+          <h3>Flexible Membership</h3>
+          <p>No long-term contracts. Choose the plan that fits your lifestyle and upgrade anytime.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-5">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Recovery Zone</h3>
+          <p>Dedicated recovery area with foam rollers, stretching zones, cold plunge, and sports massage.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-6">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Community Events</h3>
+          <p>Monthly challenges, workshops, and social events that build a powerful community of athletes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Membership Plans ========== -->
+  <section class="section membership-section" id="membership">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">Invest in Yourself</span>
+        <h2 class="section-title">Membership Plans</h2>
+        <p class="section-subtitle">
+          Choose the plan that matches your ambition. Every tier delivers a premium experience.
+        </p>
+      </div>
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <div class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-tier">Starter</div>
+          <div class="pricing-amount"><sup>$</sup>49</div>
+          <div class="pricing-period">per month</div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Full Gym Access
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Locker Room Access
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Free Wi-Fi
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic Fitness Assessment
+            </li>
+          </ul>
+          <a href="#contact" class="btn-primary">Get Started <span class="btn-arrow">→</span></a>
+        </div>
+
+        <!-- Pro Plan (Featured) -->
+        <div class="pricing-card featured reveal reveal-delay-2">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-tier">Pro</div>
+          <div class="pricing-amount"><sup>$</sup>89</div>
+          <div class="pricing-period">per month</div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Everything in Starter
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Group Classes Included
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              2 Personal Training Sessions
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Nutrition Plan
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Recovery Zone Access
+            </li>
+          </ul>
+          <a href="#contact" class="btn-primary">Get Started <span class="btn-arrow">→</span></a>
+        </div>
+
+        <!-- Elite Plan -->
+        <div class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-tier">Elite</div>
+          <div class="pricing-amount"><sup>$</sup>149</div>
+          <div class="pricing-period">per month</div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Everything in Pro
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited Personal Training
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Advanced Body Composition
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Priority Booking
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              VIP Lounge Access
+            </li>
+          </ul>
+          <a href="#contact" class="btn-primary">Get Started <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Transformation Gallery ========== -->
+  <section class="section" id="gallery">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">Real Results</span>
+        <h2 class="section-title">Transformation Gallery</h2>
+        <p class="section-subtitle">
+          Our members' journeys speak louder than words. Witness the power of commitment.
+        </p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal reveal-delay-1">
+          <img src="{{ url_for('static', filename='images/transform-before.png') }}" alt="Fitness transformation before" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Before</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2">
+          <img src="{{ url_for('static', filename='images/transform-after.png') }}" alt="Fitness transformation after" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">After — 12 Weeks</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-3">
+          <img src="{{ url_for('static', filename='images/recovery-zone.png') }}" alt="Premium recovery zone" />
+          <div class="gallery-overlay">
+            <span class="gallery-label">Recovery Zone</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Trainers Section ========== -->
+  <section class="section" id="trainers" style="background: var(--bg-surface);">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">Meet the Team</span>
+        <h2 class="section-title">Our Elite Trainers</h2>
+        <p class="section-subtitle">
+          World-class coaches dedicated to helping you reach peak performance.
+        </p>
+      </div>
+      <div class="trainers-grid">
+        <div class="trainer-card reveal reveal-delay-1">
+          <div class="trainer-card-img">
+            <img src="{{ url_for('static', filename='images/trainer-1.png') }}" alt="Vikram Aditya — Head Strength Coach" />
+          </div>
+          <div class="trainer-card-info">
+            <h3>Vikram Aditya</h3>
+            <span>Head Strength Coach</span>
+            <div class="trainer-card-social">
+              <a href="#" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal reveal-delay-2">
+          <div class="trainer-card-img">
+            <img src="{{ url_for('static', filename='images/trainer-2.png') }}" alt="Ananya Sharma — Functional Training Specialist" />
+          </div>
+          <div class="trainer-card-info">
+            <h3>Ananya Sharma</h3>
+            <span>Functional Training Specialist</span>
+            <div class="trainer-card-social">
+              <a href="#" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal reveal-delay-3">
+          <div class="trainer-card-img">
+            <img src="{{ url_for('static', filename='images/trainer-3.png') }}" alt="Rohan Malhotra — Performance Coach" />
+          </div>
+          <div class="trainer-card-info">
+            <h3>Rohan Malhotra</h3>
+            <span>Performance Coach</span>
+            <div class="trainer-card-social">
+              <a href="#" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Testimonials Section ========== -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">Voices of Forge</span>
+        <h2 class="section-title">What Our Members Say</h2>
+        <p class="section-subtitle">
+          Hear from the athletes who have transformed their lives with Forge.
+        </p>
+      </div>
+      <div class="testimonials-wrapper reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="testimonial-quote">"</div>
+              <p>Forge completely changed my approach to fitness. The trainers are world-class, the equipment is immaculate, and the atmosphere pushes you to be your absolute best every single day.</p>
+              <div class="testimonial-author">
+                <strong>Devendra Sharma</strong>
+                <span>Member since 2023</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="testimonial-quote">"</div>
+              <p>I've been to dozens of gyms, but nothing compares to Forge. The personal coaching alone is worth every penny. I've lost 30 pounds and gained more confidence than I ever thought possible.</p>
+              <div class="testimonial-author">
+                <strong>Sneha Patel</strong>
+                <span>Member since 2022</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="testimonial-quote">"</div>
+              <p>The community at Forge is unlike anything I've experienced. Everyone pushes each other. The recovery zone alone makes this the best gym in the city. Absolutely elite.</p>
+              <div class="testimonial-author">
+                <strong>Aarav Mehta</strong>
+                <span>Member since 2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-nav">
+          <button id="testimonialPrev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button id="testimonialNext" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+        <div class="testimonials-dots" id="testimonialDots">
+          <button class="active" aria-label="Go to testimonial 1"></button>
+          <button aria-label="Go to testimonial 2"></button>
+          <button aria-label="Go to testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Fitness Lifestyle Section ========== -->
+  <section class="lifestyle-section" id="lifestyle">
+    <div class="lifestyle-bg">
+      <img src="{{ url_for('static', filename='images/lifestyle-gym.png') }}" alt="Cinematic luxury gym at golden hour" />
+    </div>
+    <div class="lifestyle-overlay"></div>
+    <div class="lifestyle-content reveal">
+      <blockquote>
+        "The body achieves what the mind believes."
+      </blockquote>
+      <cite>— The Forge Philosophy</cite>
+    </div>
+  </section>
+
+  <!-- ========== Contact Section ========== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Start Your Journey</h2>
+        <p class="section-subtitle">
+          Ready to transform? Book a free trial or reach out — we'd love to hear from you.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal reveal-delay-1">
+          <h3>Visit Forge</h3>
+          <p>Step inside and experience the difference. Our team is ready to welcome you.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <label>Address</label>
+                <span>42 Elite Avenue, Downtown, NY 10001</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <label>Phone</label>
+                <span>+1 (555) 234-5678</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="contact-item-text">
+                <label>Email</label>
+                <span>hello@forgefitness.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+          </div>
+          <!-- Map -->
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2!2d-73.9857!3d40.7484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzU0LjIiTiA3M8KwNTknMDguNSJX!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Forge Fitness Location"></iframe>
+          </div>
+        </div>
+
+        <form class="contact-form reveal reveal-delay-2" id="contactForm" action="https://formspree.io/f/xnjkbwjw" method="POST" data-formspree="true">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Arjun" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Mehta" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="arjun@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest" name="interest">
+              <option value="" disabled selected>Select an option</option>
+              <option value="membership">Membership Plans</option>
+              <option value="personal-training">Personal Training</option>
+              <option value="group-classes">Group Classes</option>
+              <option value="free-trial">Free Trial</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your fitness goals..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary">
+            Send Message
+            <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">FORGE<span>.</span></a>
+          <p>Where elite training meets luxury. Push your limits in a world-class environment built for those who demand excellence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#training">Training</a>
+          <a href="#features">Why Us</a>
+          <a href="#membership">Membership</a>
+          <a href="#trainers">Trainers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#contact">Contact</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <!-- Newsletter Signup -->
+      <div class="newsletter-bar" id="newsletterBar">
+        <div class="newsletter-text">
+          <h4>Stay in the Loop</h4>
+          <p>Get exclusive offers, training tips, and event updates.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" name="newsletter_email" placeholder="Enter your email" required />
+          <button type="submit" class="btn-primary btn-sm">Subscribe <span class="btn-arrow">→</span></button>
+        </form>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Forge Fitness. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== Back to Top ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ========== Mobile Bottom Navigation ========== -->
+  <div class="mobile-bottom-nav">
+    <a href="#training" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M3 10v4"/><path d="M5 8v8"/><path d="M19 8v8"/><path d="M21 10v4"/><path d="M12 3v18"/></svg>
+      <span>Programs</span>
+    </a>
+    <a href="#features" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9.09 9 1-1a3 3 0 0 1 5.4 3c0 2-3 3-3 3"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+      <span>Why Us</span>
+    </a>
+    <a href="#membership" class="mobile-nav-cta" aria-label="Join Now">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+    </a>
+    <a href="#trainers" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span>Coaches</span>
+    </a>
+    <a href="#contact" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Contact</span>
+    </a>
+  </div>
+
+  <!-- ========== Toast Notifications ========== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
